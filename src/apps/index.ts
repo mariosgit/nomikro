@@ -13,4 +13,4 @@ export const APPS = {
 
 export type AppName = keyof typeof APPS;
 export const isAppName = (s: string): s is AppName => s in APPS;
-export const DEFAULT_APP: AppName = 'lab';
+export const DEFAULT_APP: AppName = 'muop';
